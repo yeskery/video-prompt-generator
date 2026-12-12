@@ -1,6 +1,6 @@
 # 通用视频提示词七大结构模板（Templates A–G）
 
-根据用户题材选取最匹配的模板并填充具体细节。若用户指定了特定模型，生成时再结合 [model-dialects.md](./model-dialects.md) 调整 `@` 引用、参数位置与负向字段。
+根据用户题材选取最匹配的模板并填充具体细节。参数、制作说明和负向词按需另列，交付时删除占位符和未选分支。若用户指定了特定模型，生成时再结合 [model-dialects.md](./model-dialects.md) 调整 `@` 引用、参数位置与负向字段。
 
 ---
 
@@ -49,6 +49,8 @@
 
 ## Template B · 第一人称 POV / 男友视角（一镜到底四段式）
 
+若人物需要持续行走，用[示例 6](./examples.md)的前进跟拍替换下方站定动作。先确定摄影者与人物各自的移动方向和距离变化。
+
 适用：日常互动、情侣/第一人称沉浸体验、带口型台词的情感短片（常见 `9:16`，`10s` 一镜到底）。
 
 ```text
@@ -64,7 +66,7 @@
 <情绪或距离推到高潮的贴近动作>，<碎发/衣料/手部小物随贴近自然轻晃与反光>。
 
 8–10 秒：
-<人物>贴近镜头，用<气声/轻笑/嗔怪>的语气，自然说出：“<8–15 字短台词>”，尾音<上扬/拖软/停顿>，口型与声音自然同步。镜头因贴近产生轻微自动曝光与对焦呼吸变化，在这一瞬自然收尾。
+<人物>贴近镜头，用<气声/轻笑/嗔怪>的语气，自然说出：“<按自然语速能在剩余时间说完的短台词>”，尾音<上扬/拖软/停顿>，口型与声音自然同步。镜头因贴近产生轻微自动曝光与对焦呼吸变化，在这一瞬自然收尾。
 
 人物表现：<年龄、外貌气质与穿搭锚点，若用参考图则声明严格锁脸锁服装>；核心情绪是“<一句话情绪内核>”。
 
@@ -93,7 +95,7 @@
 - 0–3 秒：<自然开场动作，如轻拨头发、随手整理衣领或看向一侧>
 - 3–6 秒：<听见动静转向镜头，自然微笑或用自然普通话口吻说出“<台词>”，口型同步>
 - 6–10 秒：<随节奏小幅度律动/走动或靠近镜头收尾，表情松弛自然>
-画质与手机真实感：真实 iPhone/手机前置或主摄日常视频质感，轻微手持呼吸晃动、自动对焦缓慢合焦的呼吸感、轻微自动曝光漂移、暗部保留细小 ISO 噪点与移动端低码率压缩感，发丝与快速手势允许轻微自然运动模糊。
+画质与手机真实感：真实 iPhone/手机前置或主摄日常视频质感，轻微手持呼吸晃动、自动对焦缓慢合焦的呼吸感、轻微自动曝光漂移、暗部保留细小 ISO 噪点，发丝与快速手势允许轻微自然运动模糊。
 声音：<真实室内外环境底噪 + 轻声人声或日常轻快 BGM，无多余杂音>。
 禁止：HDR 高动态、影棚级完美打光、电影级过度浅景深、过度磨皮塑料肌、超清锐利广告大片感、换脸、服装变化、多余手指、字幕水印。
 ```
@@ -107,7 +109,7 @@ Action Timeline:
 - 0–3s: <Simple opening action, slight natural handheld movement>.
 - 3–6s: <Turns toward lens, natural micro-expression or spoken line in natural tone: "<short line>" with natural lip-sync>.
 - 6–10s: <Gentle movement or stepping slightly closer, natural ending>.
-Camera & Mobile Realism: Authentic low-to-mid-bitrate smartphone camera look (720p mobile compression feel), natural handheld shake, subtle focus breathing, mild auto-exposure drift, slight grain in shadows, natural motion blur on fast hand/hair movement. Smartphone device itself is not visible in selfie view.
+Camera & Mobile Realism: Natural smartphone footage, natural handheld shake, subtle focus breathing, mild auto-exposure drift, slight grain in shadows, natural motion blur on fast hand/hair movement. Smartphone device itself is not visible in selfie view.
 Audio: <Natural room tone / street ambience + clear casual voice / light ambient sound>.
 Avoid: HDR, studio lighting, cinematic shallow depth of field, airbrushed skin, overly sharp commercial look, jump cuts, morphing, extra fingers, text, watermarks.
 ```
@@ -120,7 +122,7 @@ Avoid: HDR, studio lighting, cinematic shallow depth of field, airbrushed skin, 
 
 ### 中文实时卡点版
 ```text
-<10>秒，真人实拍，手机固定支架拍摄真实质感，明亮中性色调，<9:16> 竖屏。全程固定机位不动仅轻微自然晃动，以中近景/全身为主突出力度与表情，<固定简约背景如米白墙+木地板>贯穿全片。
+<10>秒，真人实拍，手机固定支架拍摄真实质感，明亮中性色调，<9:16> 竖屏。全程固定机位，背景保持稳定，以中近景/全身为主突出力度与表情，<固定简约背景如米白墙+木地板>贯穿全片。
 时间流速锁定：全程 real-time 实时 1 倍速，严禁升格慢放或飘浮慢动作。动作发力瞬间带轻微动态模糊，长发与衣摆甩动有真实拖影；允许手机 ISO 细微噪点与移动端压缩感，禁电影级完美打光。
 主角：<外貌、发型、修身穿搭与配饰锁定，全程保持眼神与镜头互动>。纯舞蹈律动表演，不做脱离节奏的戏剧哑剧。
 分镜卡点（音乐约 <BPM> BPM，每拍约 <60/BPM> 秒）：
@@ -261,7 +263,7 @@ Avoid: Character redesign, face drift, sudden teleporting, unmotivated slow moti
 
 ## Template G · 单镜顺序电影段 / 治愈风光 / 沉浸式 ASMR
 
-### G1 · 单镜自然顺序一段话（通用单镜 / LTX-2.5 / Veo 极佳）
+### G1 · 单镜自然顺序一段话（通用单镜 / LTX-2.5 / Veo）
 按「景别与主体 → 发生动作 → 镜头轨迹 → 光线色调 → 焦段质感 → 声音」的物理发生顺序撰写，不堆砌无序关键词：
 ```text
 <景别与主体初始画面，如贴近地面的中景中，一位穿素白亚麻衫的女生站在雨后石板巷口>。<按发生顺序写 1–2 个连贯动作与微表情，如她先低头收起透明雨伞，甩落伞面水珠，随后抬头望向巷尾亮起的暖黄灯笼>。<镜头运动轨迹，如镜头从她身侧缓慢向前推进并微微上摇至半身侧脸>。<光线与质感，如阴雨黄昏的冷蓝天光与暖橙灯影交织，50mm f/2 浅景深，自然胶片细颗粒与湿润地面反光>。<声音设计，如清楚的雨滴敲打伞面声、收伞布料摩擦声、远处隐约车流低鸣，无配乐无人声对白>。
